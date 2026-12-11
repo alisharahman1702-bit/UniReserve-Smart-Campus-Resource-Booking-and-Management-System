@@ -1,0 +1,34 @@
+/* Tailwind CSS v4 + daisyUI 5, configured exactly like the class-11 repo:
+   the framework is pulled in with a single @import and plugins are added
+   with the @plugin directive (no tailwind.config.js in v4). */
+@import "tailwindcss";
+@plugin "daisyui";
+
+/* ------------------------------------------------------------------
+   Times New Roman across the WHOLE application, as required by the brief.
+   Listing the interactive/table elements explicitly guarantees they
+   inherit the serif face even where the browser would force its own
+   default (buttons, inputs, selects, textareas, tables).
+   ------------------------------------------------------------------ */
+html,
+body,
+#root,
+button,
+input,
+select,
+textarea,
+table {
+  font-family: "Times New Roman", Times, serif;
+}
+
+/* Make the app fill the viewport height so the footer sits at the bottom
+   even on short pages. */
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+}
