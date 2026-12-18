@@ -3,7 +3,8 @@ import { Link, useNavigate } from "react-router";
 import {
   ArrowRight,
   BarChart3,
-  Bell,
+  Bell,                               
+  BellRing,
   Building2,
   CalendarClock,
   CalendarCheck,
@@ -212,9 +213,9 @@ const Home = () => {
       iconColor: "bg-cyan-100 text-cyan-700",
     },
     {
-      title: "Instant Notifications",
-      text: "Never miss an update",
-      icon: Bell,
+      title: "Instant & Email Notifications",
+      text: "Receive booking approval and rejection updates instantly",
+      icon: BellRing,
       iconColor: "bg-emerald-100 text-emerald-700",
     },
     {
